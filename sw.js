@@ -1,4 +1,4 @@
-const CACHE = 'stirnraten-v2';
+const CACHE = 'stirnraten-v3';
 const FILES = ['./index.html', './manifest.json'];
 
 self.addEventListener('install', e => {

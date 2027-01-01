@@ -13,35 +13,39 @@ Word packs live in `packs/*.json` and are registered in `PACK_REGISTRY` inside
 (`enabledPacks`) and is applied every time a new round starts
 (`buildWordPool()` reads the current setting at game start).
 
-### DWDS Erweiterung (`packs/pack-extension.json`)
+### Wortschatz-Erweiterung (`packs/pack-extension.json`)
 
-Optional pack with 54 words from two themes (Fußball, Weihnachten), curated
-from the [DWDS](https://www.dwds.de) (Digitales Wörterbuch der deutschen
-Sprache, BBAW):
+Optional pack with 150 words from five technical/scientific domains —
+Informatik, Elektronik, Technik, Medizin and Mathematik, 30 words each —
+sourced from the free German spelling dictionary
+[igerman98](https://www.j3e.de/ispell/igerman98/) by Björn Jacke
+(release 20161207):
 
-- Lemmas taken from the DWDS-Themenglossare
-  [Fußball](https://www.dwds.de/themenglossar/Fu%C3%9Fball) and
-  [Weihnachten](https://www.dwds.de/themenglossar/Weihnachten),
-  fetched once via their documented JSON interface (`Accept: application/json`).
-- Every word verified against the DWDS lemma database
-  (`dwdswb-headwords.json`) and filtered for everyday usability with the
-  DWDS frequency API (`https://www.dwds.de/api/frequency`).
+- Words come from igerman98's own domain word lists
+  (`dicts/informatik-xx-de_all.txt`, `elektronik-xx`, `technik-xx`,
+  `medizin-xx`, `mathematik-xx`, ispell affix format `Wort/FLAGS`).
+- Affix flags stripped, umlaut notation converted (`a"` → `ä`, `o"` → `ö`,
+  `u"` → `ü`, `s"` → `ß`, `sS` → `ß`), then manually curated for a party
+  guessing game: common nouns of ≥ 4 letters, no abbreviations, no proper
+  names, deduplicated against the base pack.
 
-**Why the words are embedded instead of fetched live in the browser:** the
-DWDS JSON endpoints used here (`themenglossar`, `api/wb/snippet`,
-`api/frequency`) send no `Access-Control-Allow-Origin` header, so a browser
-fetch from the game's origin is blocked by CORS; only `api/wb/random` is
-CORS-enabled, and random dictionary entries are unsuitable for a guessing
-game. On top of that, the [DWDS Nutzungsbedingungen](https://www.dwds.de/d/nutzungsbedingungen)
-permit automated extraction and reuse of content only with explicit
-permission, require source attribution, and limit results to the usual
-quotation extent. The pack therefore ships as a small, curated starter list
-(stichwörter only, no article content), clearly attributed in the pack file.
-For a live-fed DWDS pack, permission from BBAW plus a small CORS-enabled
-proxy would be needed.
+License: igerman98 is distributed under the GNU GPL (v2 and v3 licence texts
+ship inside the source package). Redistributing a curated subset with
+attribution is therefore unproblematic — no special permission is needed.
 
-Quelle/Source: DWDS – Digitales Wörterbuch der deutschen Sprache,
-https://www.dwds.de (Berlin-Brandenburgische Akademie der Wissenschaften).
+**Why DWDS was dropped:** an earlier revision embedded 54 football/Christmas
+words curated from the DWDS-Themenglossare. The
+[DWDS Nutzungsbedingungen](https://www.dwds.de/d/nutzungsbedingungen) permit
+automated extraction and reuse of content only with explicit permission,
+require source attribution, and limit reuse to the usual quotation extent —
+permission was not granted, so the content was replaced with the GPL-licensed
+igerman98 word lists (a static, freely redistributable dictionary). The
+registry/pack id `pack-dwds-ext` is kept unchanged so saved pack settings in
+`localStorage` keep working. Geografie (mostly proper names) and the small
+Anglizismen list were not used for the game.
+
+Quelle/Source: igerman98 — deutsches Wörterbuch von Björn Jacke,
+https://www.j3e.de/ispell/igerman98/ (GPL).
 
 ### Termux cheat sheet:
 
