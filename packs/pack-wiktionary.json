@@ -1,0 +1,1001 @@
+{
+  "id": "pack-wiktionary",
+  "name": "Wiktionary-Themen",
+  "description": "Alltagsnahe Begriffe aus Themenkategorien des deutschen Wiktionary, manuell kuratiert und als deutsche Nomen via FreeDictionaryAPI.com verifiziert.",
+  "icon": "🌍",
+  "color": "#ffb74d",
+  "version": 1,
+  "updated": "2027-01-01",
+  "source": {
+    "provider": "Wiktionary (en.wiktionary.org) – deutscher Wortbestand",
+    "url": "https://en.wiktionary.org/",
+    "release": "2027-01-01 snapshot",
+    "license": "CC BY-SA 4.0",
+    "files": [
+      "Category:de:Animals (including two subcategory levels)",
+      "Category:de:Foods",
+      "Category:de:Fruits",
+      "Category:de:Vegetables",
+      "Category:de:Beverages",
+      "Category:de:Sports",
+      "Category:de:Vehicles",
+      "Category:de:Watercraft",
+      "Category:de:Aircraft",
+      "Category:de:Body parts (including two subcategory levels)",
+      "Category:de:Clothing",
+      "Category:de:Musical instruments",
+      "Category:de:Tools",
+      "Category:de:Christmas",
+      "Category:de:Holidays",
+      "Category:de:Weather",
+      "Category:de:Kitchenware",
+      "Category:de:Furniture",
+      "Category:de:Toys",
+      "Category:de:Games"
+    ],
+    "retrieved": "2027-01-01",
+    "note": "Themenwörter aus den aufgeführten deutschen Wiktionary-Kategorien; Tier und Körper zusätzlich aus zwei Ebenen von Unterkategorien. Die Stichwörter wurden manuell auf geläufige, konkrete Begriffe ab vier Zeichen kuratiert, gegen Basis- und Erweiterungspaket dedupliziert und jedes auf einen deutschen Substantiv-Eintrag mit Definition bei FreeDictionaryAPI.com (https://freedictionaryapi.com) geprüft. Daten und Beiträge von Wiktionary contributors; Lizenz CC BY-SA 4.0."
+  },
+  "words": [
+    {
+      "w": "Ziege",
+      "c": "Tier"
+    },
+    {
+      "w": "Schaf",
+      "c": "Tier"
+    },
+    {
+      "w": "Schwein",
+      "c": "Tier"
+    },
+    {
+      "w": "Hahn",
+      "c": "Tier"
+    },
+    {
+      "w": "Wildschwein",
+      "c": "Tier"
+    },
+    {
+      "w": "Schnecke",
+      "c": "Tier"
+    },
+    {
+      "w": "Muschel",
+      "c": "Tier"
+    },
+    {
+      "w": "Qualle",
+      "c": "Tier"
+    },
+    {
+      "w": "Seestern",
+      "c": "Tier"
+    },
+    {
+      "w": "Seeigel",
+      "c": "Tier"
+    },
+    {
+      "w": "Stier",
+      "c": "Tier"
+    },
+    {
+      "w": "Ochse",
+      "c": "Tier"
+    },
+    {
+      "w": "Kalb",
+      "c": "Tier"
+    },
+    {
+      "w": "Lamm",
+      "c": "Tier"
+    },
+    {
+      "w": "Fohlen",
+      "c": "Tier"
+    },
+    {
+      "w": "Eber",
+      "c": "Tier"
+    },
+    {
+      "w": "Ferkel",
+      "c": "Tier"
+    },
+    {
+      "w": "Kater",
+      "c": "Tier"
+    },
+    {
+      "w": "Pute",
+      "c": "Tier"
+    },
+    {
+      "w": "Truthahn",
+      "c": "Tier"
+    },
+    {
+      "w": "Apfelmus",
+      "c": "Essen"
+    },
+    {
+      "w": "Braten",
+      "c": "Essen"
+    },
+    {
+      "w": "Bratkartoffeln",
+      "c": "Essen"
+    },
+    {
+      "w": "Cornflakes",
+      "c": "Essen"
+    },
+    {
+      "w": "Curry",
+      "c": "Essen"
+    },
+    {
+      "w": "Döner",
+      "c": "Essen"
+    },
+    {
+      "w": "Dürüm",
+      "c": "Essen"
+    },
+    {
+      "w": "Eierkuchen",
+      "c": "Essen"
+    },
+    {
+      "w": "Eintopf",
+      "c": "Essen"
+    },
+    {
+      "w": "Erdnussbutter",
+      "c": "Essen"
+    },
+    {
+      "w": "Fischstäbchen",
+      "c": "Essen"
+    },
+    {
+      "w": "Fleischbällchen",
+      "c": "Essen"
+    },
+    {
+      "w": "Frühlingsrolle",
+      "c": "Essen"
+    },
+    {
+      "w": "Geschnetzeltes",
+      "c": "Essen"
+    },
+    {
+      "w": "Grießbrei",
+      "c": "Essen"
+    },
+    {
+      "w": "Guacamole",
+      "c": "Essen"
+    },
+    {
+      "w": "Gyros",
+      "c": "Essen"
+    },
+    {
+      "w": "Hamburger",
+      "c": "Essen"
+    },
+    {
+      "w": "Hotdog",
+      "c": "Essen"
+    },
+    {
+      "w": "Kartoffelpuffer",
+      "c": "Essen"
+    },
+    {
+      "w": "Basketball",
+      "c": "Sport"
+    },
+    {
+      "w": "Tennis",
+      "c": "Sport"
+    },
+    {
+      "w": "Golf",
+      "c": "Sport"
+    },
+    {
+      "w": "Rugby",
+      "c": "Sport"
+    },
+    {
+      "w": "Hockey",
+      "c": "Sport"
+    },
+    {
+      "w": "Karate",
+      "c": "Sport"
+    },
+    {
+      "w": "Ringen",
+      "c": "Sport"
+    },
+    {
+      "w": "Gewichtheben",
+      "c": "Sport"
+    },
+    {
+      "w": "Eishockey",
+      "c": "Sport"
+    },
+    {
+      "w": "Marathon",
+      "c": "Sport"
+    },
+    {
+      "w": "Biathlon",
+      "c": "Sport"
+    },
+    {
+      "w": "Bodybuilding",
+      "c": "Sport"
+    },
+    {
+      "w": "Bowling",
+      "c": "Sport"
+    },
+    {
+      "w": "Bungeespringen",
+      "c": "Sport"
+    },
+    {
+      "w": "E-Sport",
+      "c": "Sport"
+    },
+    {
+      "w": "Eislaufplatz",
+      "c": "Sport"
+    },
+    {
+      "w": "Eislaufschuh",
+      "c": "Sport"
+    },
+    {
+      "w": "Leichtathletik",
+      "c": "Sport"
+    },
+    {
+      "w": "Anhänger",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Auto",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Autobus",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Bollerwagen",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Bulldozer",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Fahrrad",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Feuerwehrwagen",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Jeep",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Lastkraftwagen",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Lastwagen",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Omnibus",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Personenzug",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Planierraupe",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Raumschiff",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Rettungswagen",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Schlitten",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Schneemobil",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Schulbus",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Taxi",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Transporter",
+      "c": "Fahrzeug"
+    },
+    {
+      "w": "Nase",
+      "c": "Körper"
+    },
+    {
+      "w": "Kiefer",
+      "c": "Körper"
+    },
+    {
+      "w": "Hals",
+      "c": "Körper"
+    },
+    {
+      "w": "Hand",
+      "c": "Körper"
+    },
+    {
+      "w": "Knie",
+      "c": "Körper"
+    },
+    {
+      "w": "Bein",
+      "c": "Körper"
+    },
+    {
+      "w": "Herz",
+      "c": "Körper"
+    },
+    {
+      "w": "Schädel",
+      "c": "Körper"
+    },
+    {
+      "w": "Knochen",
+      "c": "Körper"
+    },
+    {
+      "w": "Haar",
+      "c": "Körper"
+    },
+    {
+      "w": "Wimper",
+      "c": "Körper"
+    },
+    {
+      "w": "Unterarm",
+      "c": "Körper"
+    },
+    {
+      "w": "Oberarm",
+      "c": "Körper"
+    },
+    {
+      "w": "Fußsohle",
+      "c": "Körper"
+    },
+    {
+      "w": "Handfläche",
+      "c": "Körper"
+    },
+    {
+      "w": "Schlüsselbein",
+      "c": "Körper"
+    },
+    {
+      "w": "Schulterblatt",
+      "c": "Körper"
+    },
+    {
+      "w": "Kniescheibe",
+      "c": "Körper"
+    },
+    {
+      "w": "Lippe",
+      "c": "Körper"
+    },
+    {
+      "w": "Schläfe",
+      "c": "Körper"
+    },
+    {
+      "w": "Anorak",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Anzug",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Blazer",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Bluse",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Bomberjacke",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Brautkleid",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Dirndl",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Fausthandschuh",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Handschuh",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Hemd",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Hoodie",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Hose",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Jacke",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Jeans",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Jumpsuit",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Kilt",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Kleid",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Korsett",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Krawatte",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Latzhose",
+      "c": "Kleidung"
+    },
+    {
+      "w": "Akkordeon",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Becken",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Blockflöte",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Cello",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Flöte",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Gitarre",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Glockenspiel",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Harfe",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Keyboard",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Klarinette",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Klavier",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Kontrabass",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Mundharmonika",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Oboe",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Okarina",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Orgel",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Pauke",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Piano",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Posaune",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Querflöte",
+      "c": "Musik & Instrumente"
+    },
+    {
+      "w": "Bohrer",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Bohrmaschine",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Brecheisen",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Bürste",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Feile",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Flaschenöffner",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Hammer",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Harke",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Hobel",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Inbusschlüssel",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Kneifzange",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Kombizange",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Korkenzieher",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Meißel",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Nähnadel",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Pinzette",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Rohrzange",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Säge",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Schere",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Schraubendreher",
+      "c": "Werkzeug"
+    },
+    {
+      "w": "Advent",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Adventskalender",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Adventskranz",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Bescherung",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Christbaum",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Christbaumkugel",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Christkind",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Krippenspiel",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Lametta",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Lebkuchen",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Neujahr",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Weihnachtsbaum",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Weihnachtsgans",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Weihnachtsgeschenk",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Weihnachtsmann",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Weihnachtsmarkt",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Wunderkerze",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Wunschzettel",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Zuckerstange",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Ostern",
+      "c": "Feste & Feiern"
+    },
+    {
+      "w": "Blitz",
+      "c": "Wetter"
+    },
+    {
+      "w": "Blitzeis",
+      "c": "Wetter"
+    },
+    {
+      "w": "Donner",
+      "c": "Wetter"
+    },
+    {
+      "w": "Dürre",
+      "c": "Wetter"
+    },
+    {
+      "w": "Eisregen",
+      "c": "Wetter"
+    },
+    {
+      "w": "Gewitter",
+      "c": "Wetter"
+    },
+    {
+      "w": "Glatteis",
+      "c": "Wetter"
+    },
+    {
+      "w": "Hagel",
+      "c": "Wetter"
+    },
+    {
+      "w": "Hagelkorn",
+      "c": "Wetter"
+    },
+    {
+      "w": "Hitzewelle",
+      "c": "Wetter"
+    },
+    {
+      "w": "Hurrikan",
+      "c": "Wetter"
+    },
+    {
+      "w": "Kältewelle",
+      "c": "Wetter"
+    },
+    {
+      "w": "Neuschnee",
+      "c": "Wetter"
+    },
+    {
+      "w": "Orkan",
+      "c": "Wetter"
+    },
+    {
+      "w": "Platzregen",
+      "c": "Wetter"
+    },
+    {
+      "w": "Regen",
+      "c": "Wetter"
+    },
+    {
+      "w": "Regenwolke",
+      "c": "Wetter"
+    },
+    {
+      "w": "Schneeregen",
+      "c": "Wetter"
+    },
+    {
+      "w": "Sonnenschein",
+      "c": "Wetter"
+    },
+    {
+      "w": "Starkregen",
+      "c": "Wetter"
+    },
+    {
+      "w": "Abtropfsieb",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Apfelentkerner",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Barsieb",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Handmixer",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Handrührgerät",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Heißluftfritteuse",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Kartoffelstampfer",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Knoblauchpresse",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Mixer",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Pürierstab",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Saftpresse",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Schaumschläger",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Schneebesen",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Serviettenring",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Tortenheber",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Beistelltisch",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Bett",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Bügelbrett",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Esstisch",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Garderobe",
+      "c": "Küche & Haushalt"
+    },
+    {
+      "w": "Baukasten",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Flummi",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Hampelmann",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Handpuppe",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Hüpfburg",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Kuscheltier",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Luftballon",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Matrjoschka",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Papierflieger",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Plüschtier",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Puppe",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Puppenhaus",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Puppenstube",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Schaukelpferd",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Stofftier",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Tretauto",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Wasserball",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Zinnsoldat",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Brettspiel",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Eierlaufen",
+      "c": "Spielzeug & Spiele"
+    },
+    {
+      "w": "Schach",
+      "c": "Sport"
+    },
+    {
+      "w": "Stabhochsprung",
+      "c": "Sport"
+    }
+  ]
+}

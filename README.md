@@ -33,6 +33,21 @@ License: igerman98 is distributed under the GNU GPL (v2 and v3 licence texts
 ship inside the source package). Redistributing a curated subset with
 attribution is therefore unproblematic — no special permission is needed.
 
+### Wiktionary-Themen (`packs/pack-wiktionary.json`)
+
+This optional pack groups concrete, party-friendly words into themes derived
+from German topic categories on [Wiktionary](https://en.wiktionary.org/).
+Wiktionary contributors are credited under the
+[CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/).
+Every included word was checked against
+[FreeDictionaryAPI.com](https://freedictionaryapi.com) and retained only when
+the response contained a German noun entry with a definition. Wiktionary
+category data and FreeDictionaryAPI.com are both credited in the pack metadata.
+
+Category enumeration and dictionary verification use public APIs. Requests to
+the Wiktionary API are paced at no more than one per second; after an HTTP 429
+response, wait 30–60 seconds before resuming.
+
 **Why DWDS was dropped:** an earlier revision embedded 54 football/Christmas
 words curated from the DWDS-Themenglossare. The
 [DWDS Nutzungsbedingungen](https://www.dwds.de/d/nutzungsbedingungen) permit
